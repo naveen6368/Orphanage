@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | Orphanage System</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-attachment: fixed;
+            display: flex; align-items: center; justify-content: center; min-height: 100vh;
+        }
+        .contact-container { 
+            background: white; width: 400px; padding: 35px; 
+            border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.4); 
+        }
+        h2 { text-align: center; color: #333; margin-top: 0; }
+        .info-row { display: flex; align-items: center; margin-bottom: 20px; }
+        .info-icon { font-size: 24px; margin-right: 15px; color: #28a745; }
+        .info-text { color: #555; font-size: 15px; }
+        .contact-form input, .contact-form textarea {
+            width: 100%; padding: 12px; margin-bottom: 15px;
+            border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box;
+        }
+        .btn-send { 
+            width: 100%; padding: 12px; background: #007bff; color: white;
+            border: none; border-radius: 6px; cursor: pointer; font-weight: bold;
+        }
+        .btn-send:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="contact-container">
+        <h2>Get in Touch</h2>
+        
+        <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div class="info-text">123 Hope Street, Care City, 560001</div>
+        </div>
+        <div class="info-row">
+            <div class="info-icon">📞</div>
+            <div class="info-text">+91 8888888888</div>
+        </div>
+        <div class="info-row">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">support@orphanagecare.com</div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="How can we help you?" rows="3" required></textarea>
+            <button type="button" class="btn-send" onclick="alert('Message Sent! We will contact you soon.')">Send Message</button>
+        </form>
+        <p style="text-align:center;"><a href="index.jsp" style="font-size:13px; color:#666;">Back Home</a></p>
+    </div>
+</body>
+</html>

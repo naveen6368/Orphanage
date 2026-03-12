@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>About Us | Orphanage System</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-attachment: fixed;
+            color: white; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        }
+        .content-box { 
+            background: rgba(255, 255, 255, 0.95); color: #333;
+            padding: 40px; border-radius: 15px; max-width: 800px; margin: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); text-align: center;
+        }
+        h1 { color: #2c3e50; margin-bottom: 20px; }
+        p { line-height: 1.8; font-size: 17px; color: #555; }
+        .mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px; }
+        .mission-item { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 5px solid #28a745; }
+        .back-link { margin-top: 25px; display: block; color: #007bff; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="content-box">
+        <h1>About Our Mission</h1>
+        <p>
+            Welcome to the <strong>Orphanage People Connecting System</strong>. Our platform was created 
+            to bridge the gap between vulnerable children and a compassionate community. 
+            We believe that every child deserves a loving home and a bright future.
+        </p>
+        
+        <div class="mission-grid">
+            <div class="mission-item">
+                <h3 style="margin:0; color:#28a745;">Our Vision</h3>
+                <p style="font-size:14px;">To ensure no child grows up without the support and love of a family.</p>
+            </div>
+            <div class="mission-item" style="border-left-color: #007bff;">
+                <h3 style="margin:0; color:#007bff;">Our Values</h3>
+                <p style="font-size:14px;">Transparency, Care, and Community Integrity in every connection.</p>
+            </div>
+        </div>
+
+        <a href="user_home.jsp" class="back-link">>>Return To Home<<</a>
+    </div>
+</body>
+</html>

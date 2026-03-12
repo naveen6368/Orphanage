@@ -1,0 +1,46 @@
+SetupDatabase SQL Form:-
+
+
+CREATE DATABASE orphanage_db;
+USE orphanage_db;
+
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(50) NOT NULL,
+    role VARCHAR(20) DEFAULT 'user'
+);
+
+-- Pre-insert the Admin (Company Credentials)
+INSERT INTO users (username, password, role) VALUES ('admin_manoj', 'admin@2026', 'admin');
+
+CREATE TABLE events (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(255) NOT NULL,
+    description TEXT NOT NULL,
+    event_date DATE NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE children (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    age INT,
+    gender VARCHAR(10),
+    admission_date DATE,
+    status VARCHAR(50) DEFAULT 'Available'
+);
+CREATE TABLE adoption (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    child_id INT,
+    applicant_name VARCHAR(100),
+    contact VARCHAR(20),
+    status VARCHAR(50) DEFAULT 'Pending',
+    FOREIGN KEY (child_id) REFERENCES children(id)
+);
+CREATE TABLE donations (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    donor_name VARCHAR(100),
+    amount DECIMAL(10,2),
+    donation_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    purpose VARCHAR(255)
+);
